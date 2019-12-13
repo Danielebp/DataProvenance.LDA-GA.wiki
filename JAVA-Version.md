@@ -1,4 +1,5 @@
-### Main page for the JAVA code
+The JAVA code for the Data Provenance project is available [here](https://github.com/Mightymaster123/LDA-GA-Data-Provenance/tree/liudong). On this page I will briefly discuss the Java code and its design to provide a better understanding of the project. 
+It is important to note however, that this wiki page and GitHub repository is dedicated to the C++ version only.
 
 ### Summary of Files:
 Document files:
