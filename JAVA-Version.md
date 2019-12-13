@@ -1,4 +1,4 @@
-## Main page for the JAVA code
+### Main page for the JAVA code
 
 ### Summary of Files:
 Document files:
