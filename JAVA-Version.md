@@ -1,24 +1,25 @@
-Main page for the JAVA code
+## Main page for the JAVA code
 
-Document files:
+## Summary of Files:
+### Document files:
 * Document.java
 * Article.java
 * SourceFile.java
 
-Parallel/Network Files
+### Parallel/Network Files
 * Master.java
 * Slave.java
 * NetworkManager.java
 * MyThread.java
 
-Utility Files
+### Utility Files
 * MalletInput.java
 * KeywordExtractor.java
 * SystemInfo.java
 * PopulationConfig.java
 * ResultStatistics.java
 
-Logic Files
+### Logic Files
 * Main.java
 * Cluster.java
 * DataProvenance.java
